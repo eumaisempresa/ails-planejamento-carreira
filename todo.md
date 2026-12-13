@@ -13,6 +13,8 @@
 - [ ] Normalizar o primeiro curso declarativo com competências, situações, práticas, testes e evidências.
 - [x] Definir o blueprint do novo curso "Da Execução à Estratégia: a Pirâmide de Competências Executivas".
 - [ ] Construir e validar o Módulo 1 da Pirâmide antes de expandir os demais módulos.
+- [x] Criar a primeira entrega funcional independente do curso, com página inicial, autoavaliação, Módulo 1, quiz, caso e prática local.
+- [ ] Revisar o conteúdo e a experiência do Módulo 1 antes de liberar os módulos seguintes.
 
 ## Núcleo funcional
 

@@ -1,0 +1,45 @@
+{
+  "courseId": "piramide-competencias-executivas-001",
+  "slug": "piramide-competencias-executivas",
+  "titulo": "Da Execução à Estratégia: a Pirâmide de Competências Executivas",
+  "descricao": "Um percurso para compreender e ampliar o escopo de atuação entre os níveis operacional, tático e estratégico.",
+  "publico": "Gerentes, coordenadores e executivos em preparação para posições de maior escopo",
+  "duracao": "7 módulos · 10 horas estimadas",
+  "status": "em_desenvolvimento",
+  "modulosPrevistos": 7,
+  "modulosDisponiveis": 1,
+  "competencias": {
+    "operacional": [
+      "Excelência de execução",
+      "Disciplina de processos",
+      "Solução de problemas"
+    ],
+    "tatico": [
+      "Planejamento e priorização",
+      "Gestão por indicadores",
+      "Desenvolvimento de pessoas"
+    ],
+    "estrategico": [
+      "Pensamento sistêmico",
+      "Escolhas sob incerteza",
+      "Influência executiva"
+    ]
+  },
+  "avaliacoes": ["auto1"],
+  "politicaDados": "As respostas ficam neste navegador nesta versão. Não inclua dados confidenciais.",
+  "modulos": [
+    {
+      "numero": 1,
+      "slug": "modulo1",
+      "titulo": "A pirâmide e a transição executiva",
+      "status": "disponivel",
+      "competencias": ["Leitura de escopo", "Consciência de transição", "Pensamento sistêmico inicial"]
+    },
+    {"numero": 2, "titulo": "Excelência operacional", "status": "planejado"},
+    {"numero": 3, "titulo": "A passagem para o tático", "status": "planejado"},
+    {"numero": 4, "titulo": "Gestão tática", "status": "planejado"},
+    {"numero": 5, "titulo": "A passagem para o estratégico", "status": "planejado"},
+    {"numero": 6, "titulo": "Atuação estratégica", "status": "planejado"},
+    {"numero": 7, "titulo": "Mapa de prontidão e plano de 90 dias", "status": "planejado"}
+  ]
+}
