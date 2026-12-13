@@ -9,6 +9,8 @@
 - [x] Registrar a Arquitetura Oficial do EU+ e o Framework Consolidado como referências normativas.
 - [ ] Incorporar os quatro documentos institucionais restantes.
 - [ ] Consolidar conflitos, versões, conceitos e regras metodológicas.
+- [x] Analisar o repositório EU⁺ Executivo e definir a arquitetura reutilizável de cursos por competências.
+- [ ] Normalizar o primeiro curso declarativo com competências, situações, práticas, testes e evidências.
 
 ## Núcleo funcional
 

@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "AILS⁺ Planejamento de Carreira"
+    },
+    {
+      "path": "/404",
+      "title": "Página não encontrada"
+    }
+  ]
+}
